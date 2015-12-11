@@ -1,7 +1,5 @@
 # Openscad Tutorial
 
-**Thursday 10/12/2015**
-
 ## Intro
 
 Openscad es una especie de compilador de geometría 3d basado en el paradigma CSG.
